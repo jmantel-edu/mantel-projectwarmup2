@@ -1,0 +1,34 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: dimgray;
+}
+
+img {
+    width: 400px;
+    align-self: center;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color:black;
+    text-align: center;
+}
+
+p {
+    color: white;
+}
+
+::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+#center {
+    display: grid;
+    justify-content: center;
+    place-items: center;
+}
+
+ul li {
+    color: white;
+}
